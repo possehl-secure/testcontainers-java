@@ -9,6 +9,7 @@ This project provides additional test-containers for [Testcontainers Java](https
 ## Documentation
 
 - [General documentation](https://java.testcontainers.org)
+- [OpenDJ Testcontainer](modules/opendj/README.md)
 
 ## License
 
